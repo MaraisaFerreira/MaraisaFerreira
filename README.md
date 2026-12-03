@@ -2,15 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:6A4FB6,100:4F5A7F">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&pause=50&color=AE81FF&center=true&width=800&height=100&lines=Hey+there+%F0%9F%91%8B%F0%9F%8F%BB%2C+welcome+to+my+github!;I'm+Mara%C3%ADsa+Ferreira%2C+backend+developer." alt="Maraísa Ferreira, backend developer." /></a>
   <br>
-  <img height="50em" src="https://icongr.am/devicon/java-original.svg?size=128&color=currentColor" alt="Java">
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
   <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>
-  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring">
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>
-  <img height="50em" src="https://icongr.am/devicon/nodejs-original.svg?size=128&color=currentColor" alt="Node.js">
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>
-  <img height="50em" src="https://icongr.am/devicon/react-original.svg?size=128&color=currentColor" alt="React">
-  <!-- <span>&nbsp;&nbsp;&nbsp;&nbsp;</span> -->
-  <!-- <img height="80px" src="https://icongr.am/devicon/typescript-original.svg?size=128&color=currentColor"> -->
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring">
 </div>
 <br><br>
 <hr>
@@ -58,16 +52,14 @@ public class Maraisa {
   <h2>🛠 Main Skills</h2>
   <div align="left" style="display: inline_block">
   <h3>▫ Backend</h3>
-  <img  src="https://skillicons.dev/icons?i=java,spring,nodejs,express&perline=5&theme=light">
+  <img  src="https://skillicons.dev/icons?i=java,spring&perline=5&theme=dark">
   <div align="right" style="display: inline_block">
   <img src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/coding.png" alt="Coding" min-width="300px" max-width="300px" width="300px" align="right" margin="100em">
   </div>
   <h3>▫ Database</h3>
-  <img  src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&perline=5&theme=light">
-  <h3>▫ Frontend</h3>
-  <img  src="https://skillicons.dev/icons?i=js,html,css,react,vite,bootstrap&perline=5&theme=light">
+  <img  src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=5&theme=dark">
   <h3>▫ Tools</h3>
-  <img  src="https://skillicons.dev/icons?i=git,github,maven,yarn,npm,linux,idea,vscode,postman,notion&perline=5&theme=light">
+  <img  src="https://skillicons.dev/icons?i=git,github,maven,linux,idea,postman,notion&perline=4&theme=dark">
   
   </div>
 </div>
@@ -78,7 +70,7 @@ public class Maraisa {
     <br>
    <a href="https://www.linkedin.com/in/maraisaferreira" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&perline=5" target="_blank"></a>
     <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-   <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail&perline=5&theme=light"></a> 
+   <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail&perline=5&theme=dark"></a> 
 </div>
 <br>
 <hr>
@@ -90,7 +82,7 @@ public class Maraisa {
     <img src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/computer.png" alt="Computer" min-width="250px" max-width="250px" width="250px" align="right" margin="100em">
   </div>
   <h5>▫ Next on my list:</h5>
-   <img  src="https://skillicons.dev/icons?i=docker,aws,ts,electron&perline=5">
+   <img  src="https://skillicons.dev/icons?i=docker,aws,bash,kubernetes&perline=5&theme=dark">
   </div>
   
   <br><br>
