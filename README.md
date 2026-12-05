@@ -95,9 +95,9 @@ public class Maraisa {
 <div align="center">
   <h2>📧 You can reach me on: </h2>
     <br>
-   <a href="https://www.linkedin.com/in/maraisaferreira" target="_blank"><img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="Linkedin"></a>
+   <a href="https://www.linkedin.com/in/maraisaferreira" target="_blank"><img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="Linkedin"></a>
   <span>&nbsp;</span>
-  <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail&theme=dark"></a> 
+  <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img height="50em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/gmail_logo.webp"></a> 
 </div>
 <br>
 <hr>
@@ -109,13 +109,13 @@ public class Maraisa {
     <img src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/computer.png" alt="Computer" min-width="250px" max-width="250px" width="250px" align="right" margin="100em">
   </div>
   <h5>▫ Next on my list:</h5>
-     <img height="47em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud">
+     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud">
     <span>&nbsp;</span>
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes">
     <span>&nbsp;</span>
-    <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS">
+    <img height="50em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/aws_logo.png" alt="AWS">
     <span>&nbsp;</span>
-    <img height="53em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash"> 
+    <img height="53em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/bash_logo.png" alt="Bash"> 
   </div>
   
   <br><br>
