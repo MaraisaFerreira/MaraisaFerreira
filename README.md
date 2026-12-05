@@ -5,6 +5,8 @@
   <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
   <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring">
+  <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>
+  <img height="50em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/spring-boot-logo.webp" alt="Spring Boot">
 </div>
 <br><br>
 <hr>
@@ -52,14 +54,16 @@ public class Maraisa {
   <h2>🛠 Main Skills</h2>
   <div align="left" style="display: inline_block">
   <h3>▫ Backend</h3>
-  <img  src="https://skillicons.dev/icons?i=java,spring&perline=5&theme=dark">
+  <img  src="https://skillicons.dev/icons?i=java,spring&perline=5">
+  <span>&nbsp;</span>
+  <img height="50em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/spring-boot-logo.webp" alt="Spring Boot">
   <div align="right" style="display: inline_block">
   <img src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/coding.png" alt="Coding" min-width="300px" max-width="300px" width="300px" align="right" margin="100em">
   </div>
   <h3>▫ Database</h3>
   <img  src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=5&theme=dark">
   <h3>▫ Tools</h3>
-  <img  src="https://skillicons.dev/icons?i=git,github,maven,linux,idea,postman,notion&perline=4&theme=dark">
+  <img  src="https://skillicons.dev/icons?i=git,github,maven,docker,linux,idea,postman,notion&perline=4&theme=dark">
   
   </div>
 </div>
@@ -82,7 +86,7 @@ public class Maraisa {
     <img src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/computer.png" alt="Computer" min-width="250px" max-width="250px" width="250px" align="right" margin="100em">
   </div>
   <h5>▫ Next on my list:</h5>
-   <img  src="https://skillicons.dev/icons?i=docker,aws,bash,kubernetes&perline=5&theme=dark">
+   <img  src="https://skillicons.dev/icons?i=gcp,aws,bash,kubernetes&perline=5&theme=dark">
   </div>
   
   <br><br>
