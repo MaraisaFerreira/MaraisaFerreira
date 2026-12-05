@@ -3,9 +3,9 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&pause=50&color=AE81FF&center=true&width=800&height=100&lines=Hey+there+%F0%9F%91%8B%F0%9F%8F%BB%2C+welcome+to+my+github!;I'm+Mara%C3%ADsa+Ferreira%2C+backend+developer." alt="Maraísa Ferreira, backend developer." /></a>
   <br>
   <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>
+  <span>&nbsp;&nbsp;</span>
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring">
-  <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>
+  <span>&nbsp;&nbsp;</span>
   <img height="50em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/spring-boot-logo.webp" alt="Spring Boot">
 </div>
 <br><br>
@@ -54,17 +54,40 @@ public class Maraisa {
   <h2>🛠 Main Skills</h2>
   <div align="left" style="display: inline_block">
   <h3>▫ Backend</h3>
-  <img  src="https://skillicons.dev/icons?i=java,spring&perline=5">
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
+  <span>&nbsp;</span>
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Framework">
   <span>&nbsp;</span>
   <img height="50em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/spring-boot-logo.webp" alt="Spring Boot">
   <div align="right" style="display: inline_block">
   <img src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/coding.png" alt="Coding" min-width="300px" max-width="300px" width="300px" align="right" margin="100em">
   </div>
   <h3>▫ Database</h3>
-  <img  src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=5&theme=dark">
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="Postgresql">
+  <span>&nbsp;&nbsp;</span>
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySql">
+  <span>&nbsp;</span>
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDb">
+  <span>&nbsp;</span>
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flyway/flyway-original.svg" alt="Flyway">
   <h3>▫ Tools</h3>
-  <img  src="https://skillicons.dev/icons?i=git,github,maven,docker,linux,idea,postman,notion&perline=4&theme=dark">
-  
+  <img height="47em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+  <span>&nbsp;</span>
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="Github">
+  <span>&nbsp;</span>
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" alt="Maven">
+  <span>&nbsp;</span>
+  <img height="53em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker">
+  <span>&nbsp;</span>
+  <img height="46em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux">
+  <br><br>
+  <img height="46em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="IntelliJ IDE">  
+  <span>&nbsp;</span>
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/insomnia/insomnia-original.svg" alt="Insomnia">
+  <span>&nbsp;</span>
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman">
+  <span>&nbsp;</span>
+  <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" alt="Notion">  
   </div>
 </div>
 <br>
@@ -72,9 +95,9 @@ public class Maraisa {
 <div align="center">
   <h2>📧 You can reach me on: </h2>
     <br>
-   <a href="https://www.linkedin.com/in/maraisaferreira" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&perline=5" target="_blank"></a>
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-   <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail&perline=5&theme=dark"></a> 
+   <a href="https://www.linkedin.com/in/maraisaferreira" target="_blank"><img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="Linkedin"></a>
+  <span>&nbsp;</span>
+  <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail&theme=dark"></a> 
 </div>
 <br>
 <hr>
@@ -86,7 +109,13 @@ public class Maraisa {
     <img src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/computer.png" alt="Computer" min-width="250px" max-width="250px" width="250px" align="right" margin="100em">
   </div>
   <h5>▫ Next on my list:</h5>
-   <img  src="https://skillicons.dev/icons?i=gcp,aws,bash,kubernetes&perline=5&theme=dark">
+     <img height="47em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud">
+    <span>&nbsp;</span>
+    <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes">
+    <span>&nbsp;</span>
+    <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS">
+    <span>&nbsp;</span>
+    <img height="53em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash"> 
   </div>
   
   <br><br>
