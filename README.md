@@ -97,7 +97,7 @@ public class Maraisa {
     <br>
    <a href="https://www.linkedin.com/in/maraisaferreira" target="_blank"><img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="Linkedin"></a>
   <span>&nbsp;</span>
-  <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img height="50em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/gmail_logo.webp"></a> 
+  <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img height="50em" width="56em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/gmail_logo.png"></a> 
 </div>
 <br>
 <hr>
@@ -113,7 +113,7 @@ public class Maraisa {
     <span>&nbsp;</span>
     <img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes">
     <span>&nbsp;</span>
-    <img height="50em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/aws_logo.png" alt="AWS">
+    <img height="45em" width="60em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/aws_logo.png" alt="AWS">
     <span>&nbsp;</span>
     <img height="53em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/bash_logo.png" alt="Bash"> 
   </div>
