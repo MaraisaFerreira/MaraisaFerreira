@@ -97,7 +97,7 @@ public class Maraisa {
     <br>
    <a href="https://www.linkedin.com/in/maraisaferreira" target="_blank"><img height="50em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="Linkedin"></a>
   <span>&nbsp;</span>
-  <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img height="50em" width="56em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/gmail_logo.png"></a> 
+  <a href = "mailto:ferreira.maraisacristina@gmail.com" target="_blank"><img height="49em" width="51em" src="https://github.com/MaraisaFerreira/MaraisaFerreira/blob/main/assets/gmail_logo.png"></a> 
 </div>
 <br>
 <hr>
